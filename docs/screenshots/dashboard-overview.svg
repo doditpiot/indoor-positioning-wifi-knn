@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="820" viewBox="0 0 1400 820">
+  <rect width="1400" height="820" fill="#07101d"/>
+  <rect x="22" y="20" width="1356" height="80" rx="18" fill="#0f1728" stroke="#24324f"/>
+  <text x="52" y="58" fill="#c4d0ec" font-size="14" font-family="Arial" text-transform="uppercase">Indoor localization · server-backed simulation</text>
+  <text x="52" y="84" fill="#ffffff" font-size="30" font-family="Arial" font-weight="700">Indoor Fingerprint Positioning Platform</text>
+  <g font-family="Arial">
+    <rect x="1020" y="30" width="90" height="54" rx="14" fill="#121d32" stroke="#2d416b"/>
+    <text x="1048" y="52" fill="#90a1c9" font-size="12">Floors</text><text x="1053" y="72" fill="#ffffff" font-size="24" font-weight="700">2</text>
+    <rect x="1120" y="30" width="110" height="54" rx="14" fill="#121d32" stroke="#2d416b"/>
+    <text x="1138" y="52" fill="#90a1c9" font-size="12">Access points</text><text x="1162" y="72" fill="#ffffff" font-size="24" font-weight="700">8</text>
+    <rect x="1240" y="30" width="112" height="54" rx="14" fill="#121d32" stroke="#2d416b"/>
+    <text x="1256" y="52" fill="#90a1c9" font-size="12">Reference points</text><text x="1284" y="72" fill="#ffffff" font-size="24" font-weight="700">40</text>
+  </g>
+  <rect x="22" y="120" width="320" height="676" rx="18" fill="#0f1728" stroke="#24324f"/>
+  <rect x="1050" y="120" width="328" height="676" rx="18" fill="#0f1728" stroke="#24324f"/>
+  <rect x="360" y="120" width="672" height="676" rx="22" fill="#0a0f1c" stroke="#24324f"/>
+
+  <text x="44" y="156" fill="#ffffff" font-size="24" font-family="Arial" font-weight="700">Scenario summary</text>
+  <rect x="44" y="180" width="276" height="76" rx="14" fill="#131e33" stroke="#24324f"/>
+  <text x="60" y="206" fill="#90a1c9" font-size="13" font-family="Arial">True position</text>
+  <text x="60" y="234" fill="#ffffff" font-size="22" font-family="Arial" font-weight="700">Floor 2 · (4.84, 7.12) m</text>
+  <rect x="44" y="270" width="276" height="76" rx="14" fill="#131e33" stroke="#24324f"/>
+  <text x="60" y="296" fill="#90a1c9" font-size="13" font-family="Arial">Estimated position</text>
+  <text x="60" y="324" fill="#ffffff" font-size="22" font-family="Arial" font-weight="700">Floor 2 · (5.06, 7.51) m</text>
+  <rect x="44" y="360" width="276" height="76" rx="14" fill="#131e33" stroke="#24324f"/>
+  <text x="60" y="386" fill="#90a1c9" font-size="13" font-family="Arial">Localization error</text>
+  <text x="60" y="414" fill="#32d17c" font-size="22" font-family="Arial" font-weight="700">0.45 m</text>
+
+  <text x="44" y="470" fill="#ffffff" font-size="24" font-family="Arial" font-weight="700">Observed RSSI by access point</text>
+  <g font-family="Arial" font-size="14">
+    <rect x="44" y="490" width="276" height="42" rx="10" fill="#131e33" stroke="#24324f"/>
+    <text x="58" y="516" fill="#ffffff">AP-1</text><text x="110" y="516" fill="#90a1c9">F1 · corner node</text><text x="254" y="516" fill="#ffffff">-68.1 dBm</text>
+    <rect x="44" y="540" width="276" height="42" rx="10" fill="#131e33" stroke="#24324f"/>
+    <text x="58" y="566" fill="#ffffff">AP-2</text><text x="110" y="566" fill="#90a1c9">F1 · corner node</text><text x="254" y="566" fill="#ffffff">-73.3 dBm</text>
+    <rect x="44" y="590" width="276" height="42" rx="10" fill="#131e33" stroke="#24324f"/>
+    <text x="58" y="616" fill="#ffffff">AP-5</text><text x="110" y="616" fill="#90a1c9">F2 · corner node</text><text x="254" y="616" fill="#ffffff">-48.2 dBm</text>
+    <rect x="44" y="640" width="276" height="42" rx="10" fill="#131e33" stroke="#24324f"/>
+    <text x="58" y="666" fill="#ffffff">AP-6</text><text x="110" y="666" fill="#90a1c9">F2 · corner node</text><text x="254" y="666" fill="#ffffff">-55.6 dBm</text>
+  </g>
+
+  <text x="1070" y="156" fill="#ffffff" font-size="24" font-family="Arial" font-weight="700">Weighted KNN calculation</text>
+  <rect x="1070" y="180" width="288" height="110" rx="14" fill="#131e33" stroke="#24324f"/>
+  <text x="1086" y="206" fill="#ffffff" font-size="18" font-family="Arial" font-weight="700">1. Acquire RSSI observation</text>
+  <text x="1086" y="234" fill="#c4d0ec" font-size="14" font-family="Arial">AP-1 ... AP-8 values are measured</text>
+  <text x="1086" y="256" fill="#c4d0ec" font-size="14" font-family="Arial">from the simulated terminal.</text>
+
+  <rect x="1070" y="304" width="288" height="110" rx="14" fill="#131e33" stroke="#24324f"/>
+  <text x="1086" y="330" fill="#ffffff" font-size="18" font-family="Arial" font-weight="700">2. Compute distances</text>
+  <text x="1086" y="358" fill="#c4d0ec" font-size="14" font-family="Arial">Fingerprint distances are calculated for</text>
+  <text x="1086" y="380" fill="#c4d0ec" font-size="14" font-family="Arial">all 40 reference points.</text>
+
+  <rect x="1070" y="428" width="288" height="110" rx="14" fill="#131e33" stroke="#24324f"/>
+  <text x="1086" y="454" fill="#ffffff" font-size="18" font-family="Arial" font-weight="700">3. KNN neighbors (K = 4)</text>
+  <text x="1086" y="482" fill="#c4d0ec" font-size="14" font-family="Arial">Inverse-distance weights drive floor</text>
+  <text x="1086" y="504" fill="#c4d0ec" font-size="14" font-family="Arial">voting and coordinate averaging.</text>
+
+  <text x="586" y="170" fill="#ffffff" font-size="22" font-family="Arial" font-weight="700">Dual-floor 3D view</text>
+  <polygon points="500,620 720,500 920,600 710,710" fill="#121d32" stroke="#7f93d2" stroke-width="2" opacity="0.9"/>
+  <polygon points="530,500 750,380 950,480 740,590" fill="#151f38" stroke="#8ea2ff" stroke-width="2" opacity="0.85"/>
+  <g fill="#5b7cfa">
+    <circle cx="530" cy="500" r="8"/><circle cx="750" cy="380" r="8"/><circle cx="950" cy="480" r="8"/><circle cx="740" cy="590" r="8"/>
+    <circle cx="500" cy="620" r="8"/><circle cx="720" cy="500" r="8"/><circle cx="920" cy="600" r="8"/><circle cx="710" cy="710" r="8"/>
+  </g>
+  <g fill="#8390ae">
+    <circle cx="590" cy="550" r="4"/><circle cx="660" cy="516" r="4"/><circle cx="735" cy="474" r="4"/><circle cx="810" cy="440" r="4"/>
+    <circle cx="640" cy="650" r="4"/><circle cx="708" cy="613" r="4"/><circle cx="780" cy="573" r="4"/><circle cx="845" cy="538" r="4"/>
+    <circle cx="600" cy="462" r="4"/><circle cx="673" cy="427" r="4"/><circle cx="830" cy="404" r="4"/><circle cx="889" cy="443" r="4"/>
+  </g>
+  <circle cx="705" cy="528" r="11" fill="#ff5d5d"/>
+  <circle cx="718" cy="540" r="11" fill="#32d17c"/>
+  <line x1="705" y1="528" x2="718" y2="540" stroke="#ffc15c" stroke-width="3" stroke-dasharray="6 4"/>
+  <rect x="575" y="720" width="246" height="48" rx="14" fill="#3854d5"/>
+  <text x="616" y="751" fill="#ffffff" font-size="18" font-family="Arial" font-weight="700">Generate new terminal</text>
+</svg>

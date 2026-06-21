@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Indoor Fingerprint Positioning Platform</title>
+  <link rel="stylesheet" href="/assets/styles.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <section class="side-panel left-panel">
+      <div class="brand-block">
+        <span class="subtitle">Indoor localization · server-backed simulation</span>
+        <h1>Indoor Fingerprint KNN Positioning</h1>
+      </div>
+
+      <div class="status-row" id="serverBadge">
+        <span class="status-dot"></span>
+        <span id="serverStatus">connecting to server</span>
+      </div>
+
+      <article class="info-section">
+        <h2>Terminal estimate</h2>
+        <div id="positionInfo" class="terminal-info">Waiting for positioning data...</div>
+      </article>
+
+      <article class="info-section">
+        <h2>RSSI observation</h2>
+        <div id="rssiTable" class="compact-list"></div>
+      </article>
+
+      <article class="info-section api-section">
+        <h2>HTTP API</h2>
+        <div class="api-grid">
+          <div><strong>GET</strong><code>/api/health</code></div>
+          <div><strong>GET</strong><code>/api/layout</code></div>
+          <div><strong>GET</strong><code>/api/simulations/random</code></div>
+          <div><strong>POST</strong><code>/api/position/estimate</code></div>
+        </div>
+      </article>
+    </section>
+
+    <section class="scene-panel">
+      <div class="top-metrics">
+        <div><span>Floors</span><strong>2</strong></div>
+        <div><span>Access points</span><strong>8</strong></div>
+        <div><span>Reference points</span><strong id="referencePointCount">40</strong></div>
+        <div><span>K neighbors</span><strong>4</strong></div>
+      </div>
+
+      <div id="viewer"></div>
+
+      <div class="legend-box">
+        <h3>Legend</h3>
+        <p><span class="legend-dot ap"></span>Access point</p>
+        <p><span class="legend-dot rp"></span>Reference fingerprint</p>
+        <p><span class="legend-dot truth"></span>True terminal</p>
+        <p><span class="legend-dot estimate"></span>Estimated position</p>
+      </div>
+
+      <button id="refreshButton" type="button">New terminal position</button>
+    </section>
+
+    <section class="side-panel right-panel">
+      <article class="info-section">
+        <h2>Weighted KNN calculation</h2>
+        <div id="calculationSteps" class="step-list"></div>
+      </article>
+
+      <article class="info-section">
+        <h2>KNN neighbors used</h2>
+        <div id="nearestPoints" class="compact-list"></div>
+      </article>
+    </section>
+  </main>
+
+  <script src="/vendor/three/three.min.js"></script>
+  <script src="/scripts/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+{
+  "name": "indoor-fingerprint-positioning-platform",
+  "version": "1.0.0",
+  "description": "Dual-floor indoor positioning platform using Wi-Fi RSSI fingerprinting, weighted KNN localization, corner-mounted access points, a 3D dashboard and an Express API.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "indoor-positioning",
+    "indoor-localization",
+    "wifi-fingerprinting",
+    "knn",
+    "weighted-knn",
+    "rssi",
+    "threejs",
+    "express",
+    "localization",
+    "javascript"
+  ],
+  "author": "HAMAILI Ahmed-Imad",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2",
+    "three": "0.132.2"
+  }
+}
